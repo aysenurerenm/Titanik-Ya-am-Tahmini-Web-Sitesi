@@ -1,0 +1,78 @@
+/* Genel sayfa ayarları */
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: url("/static/ship.jpg") no-repeat center center/cover;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Ana container */
+.container {
+    background: rgb(245, 238, 238); /* şeffaf siyah kutu */
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.7);
+    text-align: center;
+    width: 350px;
+    color: #fff;
+}
+
+/* Başlık */
+.container h1 {
+    font-size: 26px;
+    margin-bottom: 25px;
+    color: #ffffff !important;  /* Tam beyaz */
+    text-shadow: 0 0 12px #126f7a;
+    
+}
+
+/* Label + input grubu */
+.form-group {
+    margin-bottom: 15px;
+    text-align: left;
+}
+
+label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+    color: #090505;
+}
+
+/* Input ve select stilleri */
+input, select {
+    width: 100%;
+    padding: 8px 10px;
+    border-radius: 8px;
+    border: none;
+    outline: none;
+    font-size: 14px;
+}
+
+/* Tahmin butonu */
+button {
+    width: 100%;
+    padding: 10px;
+    border: none;
+    background: linear-gradient(90deg, #007bff, #00e5ff);
+    color: rgb(31, 27, 27);
+    font-size: 16px;
+    font-weight: bold;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: linear-gradient(90deg, #0056b3, #00bcd4);
+    transform: scale(1.05);
+}
+h2{
+    color: #ffffff !important;  /* Tam beyaz */
+    text-shadow: 0 0 12px #126f7a;
+    margin-top: 20px;
+}

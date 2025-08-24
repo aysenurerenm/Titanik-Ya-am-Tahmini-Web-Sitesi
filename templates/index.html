@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Titanic Tahmini</title>
+    <!-- CSS dosyasını bağlama -->
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <div class="container">
+        <h1>Titanic Hayatta Kalma Tahmini</h1>
+
+        <form method="POST">
+            <div class="form-group">
+                <label for="pclass">Sınıf:</label>
+                <select name="pclass">
+                    <option value="1">1. Sınıf</option>
+                    <option value="2">2. Sınıf</option>
+                    <option value="3">3. Sınıf</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label for="age">Yaş:</label>
+                <input type="number" name="age">
+            </div>
+
+            <div class="form-group">
+                <label for="title">Ünvan:</label>
+                <select name="title">
+                    <option value="bekar">Bekar Kadın</option>
+                    <option value="evli">Evli Kadın</option>
+                    <option value="erkek">Erkek</option>
+                    <option value="diger">Diğer</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label for="embarked">Bindiği Liman:</label>
+                <select name="embarked">
+                    <option value="C">C</option>
+                    <option value="Q">Q</option>
+                    <option value="S">S</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label for="fare">Ücret:</label>
+                <input type="number" name="fare">
+            </div>
+
+            <button type="submit">Tahmin Et</button>
+        </form>
+
+        {% if prediction is not none %}
+            <h2>Tahmin: {{ prediction }}</h2>
+        {% endif %}
+    </div>
+</body>
+</html>
+
